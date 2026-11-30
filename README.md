@@ -176,3 +176,17 @@ sudo venv/bin/python3 main.py -a 11 install gapps
 - [Open GApps](https://opengapps.org)
 - [Smart Dock](https://github.com/axel358/smartdock)
 - [wd-scripts](https://github.com/electrikjesus/wd-scripts/)
+
+## Uso en Windows
+
+- **WSL2 (recomendado):** `wsl --install`, después abre Ubuntu y ejecuta los scripts `.sh` como en Linux.
+- **PowerShell nativo:** los scripts de espejo tienen versión `.ps1` en `scripts/`:
+
+```powershell
+$env:GITLAB_TOKEN = "tu-token-de-gitlab"
+.\scripts\mirror-to-gitlab.ps1
+$env:GH_TOKEN = "tu-token-de-github"
+.\scripts\mirror-to-github.ps1
+```
+
+- Si el script principal solo existe en Bash, ejecútalo desde WSL o Git Bash.
